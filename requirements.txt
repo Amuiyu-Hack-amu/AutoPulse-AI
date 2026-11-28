@@ -1,0 +1,6 @@
+confluent-kafka
+python-dotenv
+streamlit
+pandas
+plotly
+scikit-learn
